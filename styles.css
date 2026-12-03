@@ -32,7 +32,8 @@ button { font: inherit; }
 .primary-nav > a.active { position: relative; }
 .primary-nav > a.active::after { position: absolute; content: ""; height: 2px; width: 16px; background: var(--orange); bottom: -11px; left: 0; }
 .nav-cta { padding: 12px 16px; border: 1px solid var(--line); transition: background .2s, color .2s; }
-.nav-cta:hover { background: var(--green); color: white; }
+.primary-nav > a.nav-cta:hover, .primary-nav > a.nav-cta:focus-visible { background: var(--green); border-color: var(--green); color: #fff; }
+.primary-nav > a.nav-cta:hover span, .primary-nav > a.nav-cta:focus-visible span { color: #fff; }
 .nav-cta span { padding-left: 9px; color: var(--orange); }
 .menu-toggle { display: none; }
 
